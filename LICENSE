@@ -1,0 +1,53 @@
+EchoScript Source-Available License (View Only)
+
+Copyright (c) 2026 Isaac Hunacek. All rights reserved.
+
+1. Scope
+
+This license applies to every file in this repository except the contents of the
+breeze-tts/ directory, which are covered by section 4.
+
+2. What you may do
+
+You may view and read the source code, documentation and other materials in this
+repository for personal reference and evaluation. Where this repository is hosted on
+GitHub, you also have the rights granted by the GitHub Terms of Service, including the
+right to view and fork the repository within GitHub.
+
+3. What you may not do
+
+Except as allowed in section 2, you may not, without prior written permission from the
+copyright holder:
+
+  a. use, run, or deploy the software, in whole or in part;
+  b. copy, reproduce, or download the materials other than as part of viewing them;
+  c. modify, adapt, translate, or create derivative works;
+  d. distribute, publish, sublicense, sell, or otherwise make the materials available
+     to others; or
+  e. use the materials, including the voice recordings, audio and story text, to train,
+     fine-tune, or evaluate machine-learning models.
+
+To ask for permission, open an issue on the repository or contact the copyright holder
+through GitHub.
+
+4. Third-party components under the Apache License 2.0
+
+The breeze-tts/ directory contains Breeze TTS 2, which is licensed under the Apache
+License, Version 2.0. That code, including the changes made to it for EchoScript, remains
+under the Apache License 2.0, and nothing in this license limits the rights that license
+grants. You may use, copy, modify, and distribute the contents of breeze-tts/ under the
+terms of the Apache License 2.0. A copy is in breeze-tts/LICENSE and at
+https://www.apache.org/licenses/LICENSE-2.0. The changes made for EchoScript are listed
+in breeze-tts/MODIFICATIONS.md.
+
+5. No warranty
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE MATERIALS OR THEIR USE.
+
+6. Termination
+
+Any use outside the terms of this license ends the permissions granted in section 2.

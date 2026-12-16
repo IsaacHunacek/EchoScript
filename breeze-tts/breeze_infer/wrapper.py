@@ -1,3 +1,4 @@
+# Added for EchoScript (2026). See MODIFICATIONS.md.
 """High-level, importable API for Breeze TTS 2 inference."""
 
 from __future__ import annotations

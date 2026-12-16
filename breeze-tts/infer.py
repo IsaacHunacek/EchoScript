@@ -1,3 +1,4 @@
+# Modified for EchoScript (2026). See MODIFICATIONS.md for the changes.
 """Single-request streaming inference for Breeze TTS 2."""
 
 from __future__ import annotations

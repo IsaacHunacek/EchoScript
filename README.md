@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/TTS-Breeze%202-1f6f86?style=flat-square" alt="Breeze TTS 2">
   <img src="https://img.shields.io/badge/LLM-Ollama-333333?style=flat-square" alt="Ollama">
   <img src="https://img.shields.io/badge/runs-locally-2e7d5b?style=flat-square" alt="Runs locally">
+  <img src="https://img.shields.io/badge/license-view%20only-555555?style=flat-square" alt="License: view only">
 </p>
 
 EchoScript turns a written story into a finished audiobook. It splits the text into
@@ -225,6 +226,11 @@ EchoScript/
 
 ## License
 
-No license has been chosen for EchoScript yet, so all rights are reserved by default.
-The bundled `breeze-tts` directory is distributed under the Apache License 2.0; see
-[breeze-tts/LICENSE](breeze-tts/LICENSE).
+EchoScript is source-available for viewing only. You may read the code, but using,
+copying, modifying or redistributing it requires written permission from the copyright
+holder. See [LICENSE](LICENSE) for the full terms.
+
+The bundled `breeze-tts` directory is the exception: it remains under the
+[Apache License 2.0](breeze-tts/LICENSE), which permits use, modification and
+redistribution under its terms. The changes made to it for EchoScript are listed in
+[breeze-tts/MODIFICATIONS.md](breeze-tts/MODIFICATIONS.md).

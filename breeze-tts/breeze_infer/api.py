@@ -1,3 +1,4 @@
+# Modified for EchoScript (2026). See MODIFICATIONS.md for the changes.
 """Thin streaming API over the PyTorch Breeze inference runtime."""
 
 from __future__ import annotations

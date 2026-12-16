@@ -1,3 +1,4 @@
+# Added for EchoScript (2026). See MODIFICATIONS.md.
 from pathlib import Path
 
 import numpy as np
