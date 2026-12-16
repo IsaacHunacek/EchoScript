@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Old prototype scripts (kept locally only)
+old/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

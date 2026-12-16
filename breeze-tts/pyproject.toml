@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breeze-tts"
+version = "0.1.0"
+description = "Importable inference wrapper for Breeze TTS 2"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dynamic = ["dependencies"]
+
+[tool.setuptools.packages.find]
+include = ["breeze_infer*", "models*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

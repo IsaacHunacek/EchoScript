@@ -1,0 +1,188 @@
+{
+  "Elena Reyes": [
+    {
+      "file": "elena-reyes-3a36a39b.wav",
+      "text": "The core is Earth's engine,",
+      "description": "A bright, energetic young woman in her twenties with a clear voice and quick, expressive delivery.",
+      "seed": 59398,
+      "duration": 1.12,
+      "created": 1796770615.723509,
+      "bandwidth": {
+        "khz": 11.7,
+        "max_khz": 12.0,
+        "grade": "full"
+      },
+      "id": "t1796770615723",
+      "cfg_scale": 4.0
+    }
+  ],
+  "Marcus": [
+    {
+      "file": "marcus-b6b556b7.wav",
+      "text": "New measurements came in.",
+      "description": "An earnest middle age man in his thirty's  with a friendly,  deep un hurried husky voice and sincere, natural deliver booming.",
+      "seed": 37574,
+      "duration": 1.92,
+      "created": 1796770648.7506845,
+      "bandwidth": {
+        "khz": 8.3,
+        "max_khz": 12.0,
+        "grade": "limited"
+      },
+      "id": "t1796770648750",
+      "cfg_scale": 4.0
+    }
+  ],
+  "narrator": [
+    {
+      "id": "t1796771856298",
+      "file": "narrator-c4760246-t1796771856298.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again.",
+      "description": "",
+      "cfg_scale": 2.0,
+      "seed": 22,
+      "duration": 8.32,
+      "created": 1796771856.3008885,
+      "bandwidth": {
+        "khz": 8.3,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771823093",
+      "file": "narrator-c4760246-t1796771823093.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again.",
+      "description": "A warm, mature male narrator with a rich, low voice and a steady, constant delivery, slight gravel",
+      "cfg_scale": 2.0,
+      "seed": 21,
+      "duration": 9.6,
+      "created": 1796771823.099831,
+      "bandwidth": {
+        "khz": 8.3,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771783954",
+      "file": "narrator-c4760246-t1796771783954.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again.",
+      "description": "A warm, mature male narrator with a rich, low voice and a steady, constant delivery, slight gravel",
+      "cfg_scale": 4.0,
+      "seed": 20,
+      "duration": 8.24,
+      "created": 1796771783.9559276,
+      "bandwidth": {
+        "khz": 8.4,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771756360",
+      "file": "narrator-c4760246-t1796771756360.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again.",
+      "description": "A warm, mature male narrator with a rich, low voice and a steady, constant delivery, slight gravel",
+      "cfg_scale": 4.0,
+      "seed": 19,
+      "duration": 8.08,
+      "created": 1796771756.3626924,
+      "bandwidth": {
+        "khz": 8.5,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771731267",
+      "file": "narrator-c4760246-t1796771731267.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again.",
+      "description": "A warm, mature male narrator with a rich, low voice and a steady, constant delivery, slight gravel",
+      "cfg_scale": 4.0,
+      "seed": 18,
+      "duration": 9.12,
+      "created": 1796771731.268194,
+      "bandwidth": {
+        "khz": 8.4,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771675977",
+      "file": "narrator-c4760246-t1796771675977.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again.",
+      "description": "A warm, mature male narrator with a rich, mid-low voice and a steady, constant delivery slightly faster rate",
+      "cfg_scale": 4.0,
+      "seed": 17,
+      "duration": 5.12,
+      "created": 1796771675.9781353,
+      "bandwidth": {
+        "khz": 6.6,
+        "max_khz": 12.0,
+        "grade": "narrow"
+      }
+    },
+    {
+      "id": "t1796771631278",
+      "file": "narrator-c4760246-t1796771631278.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened, and closed again.",
+      "description": "A warm, mature male narrator with a rich, mid-low voice and a steady, constant delivery  slightly faster rate, clear high quality, hi definition.",
+      "cfg_scale": 4.0,
+      "seed": 16,
+      "duration": 6.16,
+      "created": 1796771631.2801096,
+      "bandwidth": {
+        "khz": 8.3,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771607114",
+      "file": "narrator-c4760246-t1796771607114.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened, and closed again.",
+      "description": "A warm, mature male narrator with a rich, mid-low voice and a steady, constant delivery  slightly faster rate, clear high quality, hi definition.",
+      "cfg_scale": 4.0,
+      "seed": 15,
+      "duration": 6.24,
+      "created": 1796771607.1155207,
+      "bandwidth": {
+        "khz": 4.9,
+        "max_khz": 12.0,
+        "grade": "narrow"
+      }
+    },
+    {
+      "id": "t1796771588703",
+      "file": "narrator-c4760246-t1796771588703.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened, and closed again.",
+      "description": "A warm, mature male narrator with a rich, mid-low voice and a steady, constant delivery  slightly faster rate, clear high quality, hi definition.",
+      "cfg_scale": 4.0,
+      "seed": 14,
+      "duration": 6.56,
+      "created": 1796771588.70498,
+      "bandwidth": {
+        "khz": 8.3,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    },
+    {
+      "id": "t1796771568882",
+      "file": "narrator-c4760246-t1796771568882.wav",
+      "text": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened, and closed again.",
+      "description": "A warm, mature male narrator with a rich, mid-low voice and a steady, constant delivery  slightly faster rate, clear high quality, hi definition.",
+      "cfg_scale": 4.0,
+      "seed": 13,
+      "duration": 6.72,
+      "created": 1796771568.884318,
+      "bandwidth": {
+        "khz": 8.3,
+        "max_khz": 12.0,
+        "grade": "limited"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "assignments": {
+    "narrator": {
+      "description": "A tense, authoritative male senator with a sharp, clipped voice and a steady, measured pace, conveying a sense of calm control and deliberate seriousness.",
+      "preset": null,
+      "cfg_scale": 2.0,
+      "seed": 23,
+      "keep": false,
+      "script": "The rain had not stopped for three days, and the city seemed to hold its breath. Somewhere below, a door opened and closed again."
+    },
+    "Elena Reyes": {
+      "description": "A bright, energetic young woman in her twenties with a clear voice and quick, expressive delivery.",
+      "preset": "bright-young-woman",
+      "cfg_scale": 4.0,
+      "seed": 43,
+      "keep": false,
+      "script": ""
+    },
+    "Marcus": {
+      "description": "An earnest middle age man in his thirty's  with a friendly,  deep un hurried husky voice and sincere, natural deliver booming.",
+      "preset": "earnest-young-man",
+      "cfg_scale": 2.0,
+      "seed": 51,
+      "keep": false,
+      "script": ""
+    },
+    "Senator": {
+      "description": "A tense, authoritative male senator with a sharp, clipped voice and a steady, measured pace, conveying a sense of calm control and deliberate seriousness.",
+      "preset": null,
+      "cfg_scale": 4.0,
+      "seed": 42,
+      "keep": false,
+      "script": ""
+    },
+    "Official": {
+      "description": "A grave, middle-aged man with a deep, resonant voice and a slow, measured delivery, carrying a weathered timbre and a steady, somber tone.",
+      "preset": null,
+      "cfg_scale": 4.0,
+      "seed": 47,
+      "keep": false,
+      "script": ""
+    }
+  },
+  "custom_presets": []
+}

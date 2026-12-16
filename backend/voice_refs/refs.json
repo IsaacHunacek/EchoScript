@@ -1,0 +1,72 @@
+{
+  "Marcus": {
+    "id": "marcus-1796279365894.wav",
+    "text": "The result won't change.",
+    "description": "An earnest middle age man in his thirty's  with a friendly,  deep un hurried husky voice and sincere, natural deliver booming.",
+    "seed": 37569,
+    "source": "preview",
+    "duration": 1.28,
+    "created": 1796279365.8951373,
+    "bandwidth": {
+      "khz": 8.3,
+      "max_khz": 12.0,
+      "grade": "limited"
+    }
+  },
+  "Elena Reyes": {
+    "id": "elena-reyes-1796279377790.wav",
+    "text": "Run the simulation one more time,",
+    "description": "A bright, energetic young woman in her twenties with a clear voice and quick, expressive delivery.",
+    "seed": 59397,
+    "source": "preview",
+    "duration": 1.44,
+    "created": 1796279377.7911136,
+    "bandwidth": {
+      "khz": 8.3,
+      "max_khz": 12.0,
+      "grade": "limited"
+    }
+  },
+  "Senator": {
+    "id": "senator-1796535002661.wav",
+    "text": "I have been thinking about what you said, and I believe you were right. Some things simply take time, and the best words are often worth the wait.",
+    "description": "A tense, authoritative male senator with a sharp, clipped voice and a steady, measured pace, conveying a sense of calm control and deliberate seriousness.",
+    "seed": 56173,
+    "source": "description",
+    "duration": 6.8,
+    "created": 1796535003.4524705,
+    "bandwidth": {
+      "khz": 8.2,
+      "max_khz": 12.0,
+      "grade": "limited"
+    }
+  },
+  "Official": {
+    "id": "official-1796770852389.wav",
+    "text": "I have been thinking about what you said, and I believe you were right. Some things simply take time, and the best words are often worth the wait.",
+    "description": "A grave, middle-aged man with a deep, resonant voice and a slow, measured delivery, carrying a weathered timbre and a steady, somber tone.",
+    "seed": 76101,
+    "source": "description",
+    "duration": 10.4,
+    "created": 1796770853.014198,
+    "bandwidth": {
+      "khz": 8.4,
+      "max_khz": 12.0,
+      "grade": "limited"
+    }
+  },
+  "narrator": {
+    "id": "narrator-1796772067781.wav",
+    "text": "I have been thinking about what you said, and I believe you were right. Some things simply take time, and the best words are often worth the wait.",
+    "description": "",
+    "seed": 2,
+    "source": "take",
+    "duration": 10.56,
+    "created": 1796772068.4451625,
+    "bandwidth": {
+      "khz": 11.6,
+      "max_khz": 12.0,
+      "grade": "full"
+    }
+  }
+}
